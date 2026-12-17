@@ -13,5 +13,17 @@
 - [ ] Paint on site or take down and paint off site
 - [ ] Quote and schedule date
 
+## Other items
+### Front room – blind repair?
+- [ ] Check whether the front room blinds need repair (and what's wrong with them)
+
+### Kitchen – drop lights
+- [ ] Look at installing drop (pendant) lights in the kitchen
+- [ ] Confirm number of lights, placement and whether wiring is already there
+
+### Remove old alarms
+- [ ] Remove the old alarms
+- [ ] Confirm which alarms and where (and whether anything replaces them)
+
 ## Notes
 - 
