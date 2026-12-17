@@ -23,7 +23,6 @@
 
 ### Remove old alarms
 - [ ] Remove the old alarms
-- [ ] Confirm which alarms and where (and whether anything replaces them)
 
 ## Notes
-- 
+- Family will be out starting **Dec 22** – house will be empty, so work can be scheduled then.
